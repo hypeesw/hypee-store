@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="HYPEE_ STREETWEAR. Indumentaria urbana.">
+  <title>HYPEE_ STREETWEAR</title>
+  <link rel="icon" href="assets/logo-hypee.jpg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">HYPEE_ STREETWEAR · ENVÍOS A TODO EL PAÍS</div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="HYPEE inicio"><img src="assets/logo-hypee.jpg" alt="HYPEE_ STREETWEAR"></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    <nav id="mainNav">
+      <a href="#inicio">INICIO</a><a href="#catalogo">CATÁLOGO</a><a href="#nosotros">NOSOTROS</a><a href="#info">AYUDA</a>
+    </nav>
+    <button class="cart-trigger" id="openCart">BOLSA <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">HYPEE_ / STREETWEAR</p>
+        <h1>VESTÍ TU<br><span>ACTITUD.</span></h1>
+        <p>Indumentaria urbana. Una identidad propia, todos los días.</p>
+        <a class="button button-light" href="#catalogo">EXPLORAR TIENDA <span>↗</span></a>
+      </div>
+      <div class="hero-mark"><img src="assets/logo-hypee.jpg" alt="Logo HYPEE_"></div>
+      <div class="hero-bottom"><span>ROSARIO, ARGENTINA</span><span>EST. HYPEE_</span><span>01 — 03</span></div>
+    </section>
+
+    <section class="catalog section" id="catalogo">
+      <div class="section-heading">
+        <div><p class="eyebrow">SELECCIÓN HYPEE_</p><h2>CATÁLOGO<span>.</span></h2></div>
+        <p class="muted">Nuestras prendas estarán disponibles próximamente.</p>
+      </div>
+      <div class="catalog-tools">
+        <label class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar productos..." aria-label="Buscar productos"></label>
+        <select id="categoryFilter" aria-label="Filtrar por categoría"><option value="">Todas las categorías</option></select>
+        <select id="sizeFilter" aria-label="Filtrar por talle"><option value="">Todos los talles</option><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select>
+      </div>
+      <div id="productGrid" class="product-grid"></div>
+      <p id="emptyState" class="empty-state">ESTAMOS PREPARANDO ALGO PARA VOS.<br><span>Muy pronto vas a encontrar nuestras prendas acá.</span></p>
+    </section>
+
+    <section class="manifesto" id="nosotros">
+      <p class="eyebrow">MÁS QUE UNA PRENDA</p>
+      <h2>NO SIGAS<br>LA CALLE.<br><span>HACÉ TU CAMINO.</span></h2>
+      <p>HYPEE_ es una marca de streetwear nacida para expresar identidad a través de lo que vestís.</p>
+    </section>
+
+    <section class="info-section section" id="info">
+      <div class="section-heading"><div><p class="eyebrow">INFORMACIÓN</p><h2>TE AYUDAMOS<span>.</span></h2></div></div>
+      <div class="info-grid">
+        <article><span>01</span><h3>ENVÍOS</h3><p>Realizamos envíos a todo Argentina. El costo y el plazo se coordinan al confirmar el pedido.</p></article>
+        <article><span>02</span><h3>CAMBIOS</h3><p>Si necesitás realizar un cambio, escribinos por WhatsApp para coordinarlo. Consultá las condiciones antes de comprar.</p></article>
+        <article><span>03</span><h3>PAGOS</h3><p>Podés elegir Mercado Pago o transferencia bancaria. La disponibilidad se confirma al finalizar la compra.</p></article>
+        <article><span>04</span><h3>CONTACTO</h3><p>¿Tenés alguna consulta? Escribinos y te ayudamos con tu compra.</p></article>
+      </div>
+      <div class="faq">
+        <p class="eyebrow">PREGUNTAS FRECUENTES</p>
+        <details><summary>¿Cómo puedo comprar?</summary><p>Elegí tus productos, agregalos a la bolsa y finalizá el pedido por WhatsApp.</p></details>
+        <details><summary>¿Hacen envíos a todo el país?</summary><p>Sí, coordinamos envíos a todo Argentina.</p></details>
+        <details><summary>¿Cómo consulto por un talle?</summary><p>Podés escribirnos por WhatsApp o Instagram antes de realizar tu pedido.</p></details>
+        <details><summary>¿Cómo pago?</summary><p>Podés consultar por Mercado Pago o transferencia bancaria al coordinar el pedido.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="assets/logo-hypee.jpg" alt="HYPEE_ STREETWEAR" class="footer-logo">
+    <div><p class="eyebrow">SEGUINOS</p><a href="https://instagram.com/hypee_sw" target="_blank" rel="noopener">@hypee_sw ↗</a></div>
+    <div><p class="eyebrow">CONTACTO</p><a href="mailto:joacooo1974@gmail.com">joacooo1974@gmail.com</a><a href="https://wa.me/543413118775" target="_blank" rel="noopener">WhatsApp ↗</a></div>
+    <p class="copyright">© <span id="year"></span> HYPEE_ STREETWEAR. TODOS LOS DERECHOS RESERVADOS.</p>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/543413118775?text=Hola%20HYPEE_%2C%20tengo%20una%20consulta." target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">WA</a>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Bolsa de compras">
+    <div class="drawer-head"><h2>TU BOLSA</h2><button id="closeCart" aria-label="Cerrar">✕</button></div>
+    <div id="cartItems" class="cart-items"><p class="muted">Tu bolsa está vacía.</p></div>
+    <div class="drawer-foot"><div class="total-line"><span>SUBTOTAL</span><strong id="cartTotal">$0</strong></div><label class="payment-label" for="paymentMethod">MEDIO DE PAGO</label><select id="paymentMethod"><option>Mercado Pago</option><option>Transferencia bancaria</option></select><button id="checkoutButton" class="button button-light full">FINALIZAR POR WHATSAPP ↗</button><small>El pedido se confirma al coordinar disponibilidad, envío y pago.</small></div>
+  </aside>
+  <script src="supabase-config.js"></script>
+  <script type="module" src="storefront-online.js"></script>
+</body>
+</html>
